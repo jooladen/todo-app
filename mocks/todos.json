@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "title": "Next.js 프로젝트 완성하기",
+    "completed": false,
+    "priority": "high",
+    "category": "업무",
+    "dueDate": "2026-02-25",
+    "createdAt": "2026-02-21"
+  },
+  {
+    "id": "2",
+    "title": "운동 30분",
+    "completed": true,
+    "priority": "medium",
+    "category": "건강",
+    "dueDate": "2026-02-21",
+    "createdAt": "2026-02-21"
+  },
+  {
+    "id": "3",
+    "title": "React 공식 문서 읽기",
+    "completed": false,
+    "priority": "medium",
+    "category": "학습",
+    "dueDate": "2026-02-28",
+    "createdAt": "2026-02-20"
+  },
+  {
+    "id": "4",
+    "title": "장보기",
+    "completed": false,
+    "priority": "low",
+    "category": "일상",
+    "createdAt": "2026-02-21"
+  },
+  {
+    "id": "5",
+    "title": "주간 보고서 작성",
+    "completed": false,
+    "priority": "high",
+    "category": "업무",
+    "dueDate": "2026-02-21",
+    "createdAt": "2026-02-19"
+  }
+]

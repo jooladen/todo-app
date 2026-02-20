@@ -1,0 +1,153 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-02-20T18:07:36.332Z",
+  "activeFeatures": [
+    "domain",
+    "application",
+    "atoms",
+    "molecules",
+    "organisms",
+    "2nd"
+  ],
+  "primaryFeature": "domain",
+  "features": {
+    "domain": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T18:06:25.989Z",
+        "lastUpdated": "2026-02-20T18:06:25.989Z"
+      },
+      "lastFile": "/c/Users/jooladen/Desktop/cluade-code2/2nd/src/domain/todo.ts"
+    },
+    "application": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T18:06:42.345Z",
+        "lastUpdated": "2026-02-20T18:06:42.345Z"
+      },
+      "lastFile": "/c/Users/jooladen/Desktop/cluade-code2/2nd/src/application/todoStore.ts"
+    },
+    "atoms": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T18:06:46.720Z",
+        "lastUpdated": "2026-02-20T18:06:46.720Z"
+      },
+      "lastFile": "/c/Users/jooladen/Desktop/cluade-code2/2nd/src/components/atoms/PriorityBadge.tsx"
+    },
+    "molecules": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T18:06:56.665Z",
+        "lastUpdated": "2026-02-20T18:07:07.043Z"
+      },
+      "lastFile": "/c/Users/jooladen/Desktop/cluade-code2/2nd/src/components/molecules/AddTodoForm.tsx"
+    },
+    "organisms": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T18:07:14.459Z",
+        "lastUpdated": "2026-02-20T18:07:24.168Z"
+      },
+      "lastFile": "/c/Users/jooladen/Desktop/cluade-code2/2nd/src/components/organisms/TodoFilter.tsx"
+    },
+    "2nd": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-20T18:07:36.332Z",
+        "lastUpdated": "2026-02-20T18:07:36.332Z"
+      },
+      "lastFile": "/c/Users/jooladen/Desktop/cluade-code2/2nd/src/app/page.tsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-02-20T17:51:08.837Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-02-20T18:07:36.332Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-02-20T18:06:25.989Z",
+      "feature": "domain",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T18:06:42.345Z",
+      "feature": "application",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T18:06:46.720Z",
+      "feature": "atoms",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T18:06:56.665Z",
+      "feature": "molecules",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T18:07:07.043Z",
+      "feature": "molecules",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T18:07:14.459Z",
+      "feature": "organisms",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T18:07:24.168Z",
+      "feature": "organisms",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-20T18:07:36.332Z",
+      "feature": "2nd",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}
